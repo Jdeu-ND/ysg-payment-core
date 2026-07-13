@@ -1,0 +1,12 @@
+/vendor
+/composer.phar
+
+/.idea
+/.vscode
+
+/.phpunit.cache
+
+.DS_Store
+Thumbs.db
+
+composer.lock
